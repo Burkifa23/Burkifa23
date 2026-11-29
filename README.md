@@ -129,9 +129,9 @@ _“A jack of all trades is a master of none, but oftentimes better than a maste
 
 ## 💾 Github Activities
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#1](undefined) in [Burkifa23/AlgoFinal](https://github.com/Burkifa23/AlgoFinal)
-2. 💪 Opened PR [#1](undefined) in [Burkifa23/AlgoFinal](https://github.com/Burkifa23/AlgoFinal)
-3. ❌ Merged PR [#7](undefined) in [Burkifa23/DevLens](https://github.com/Burkifa23/DevLens)
+1. 💪 Opened PR [#4331](undefined) in [Adventech/sabbath-school-lessons](https://github.com/Adventech/sabbath-school-lessons)
+2. 🚀 Published release [Chess in Kaiju v1.0.1](https://github.com/Burkifa23/chess-in-kaiju/releases/tag/v1.0.1) in [Burkifa23/chess-in-kaiju](https://github.com/Burkifa23/chess-in-kaiju)
+3. ❌ Merged PR [#1](undefined) in [Burkifa23/AlgoFinal](https://github.com/Burkifa23/AlgoFinal)
 <!--END_SECTION:activity-->
 
 
