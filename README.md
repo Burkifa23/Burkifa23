@@ -129,9 +129,9 @@ _“A jack of all trades is a master of none, but oftentimes better than a maste
 
 ## 💾 Github Activities
 <!--START_SECTION:activity-->
-1. ❌ Merged PR [#17](undefined) in [Burkifa23/DevLens](https://github.com/Burkifa23/DevLens)
-2. 💪 Opened PR [#17](undefined) in [Burkifa23/DevLens](https://github.com/Burkifa23/DevLens)
-3. ❌ Merged PR [#4331](undefined) in [Adventech/sabbath-school-lessons](https://github.com/Adventech/sabbath-school-lessons)
+1. ❌ Merged PR [#18](undefined) in [Burkifa23/DevLens](https://github.com/Burkifa23/DevLens)
+2. 💪 Opened PR [#18](undefined) in [Burkifa23/DevLens](https://github.com/Burkifa23/DevLens)
+3. ❌ Merged PR [#17](undefined) in [Burkifa23/DevLens](https://github.com/Burkifa23/DevLens)
 <!--END_SECTION:activity-->
 
 
